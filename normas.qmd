@@ -42,6 +42,8 @@ O manuscrito deve conter: título no idioma original e em um segundo idioma; res
 
 * [Baixar Template — Folha de Rosto (.docx)](assets/RCEH_Template_Folha_de_Rosto.docx)
 * [Baixar Template — Manuscrito Anonimizado (.docx)](assets/RCEH_Template_Manuscrito_Anonimizado.docx)
+* [Baixar Template — Relato de Experiência — Educação Básica (.docx)](assets/RCEH_Template_Relato_de_Experiencia.docx)
+* [Baixar Template — Relato de Experiência — Educação Básica (.docx)](assets/RCEH_Template_Relato_de_Experiencia.docx)
 
 ## Regras de Anonimização (Avaliação Duplo-Cega)
 
@@ -70,3 +72,5 @@ Para apoiar docentes da Educação Básica e estudantes de graduação na estrut
 4. **Discussão e resultados parciais:** análise preliminar fundamentada nas fontes trabalhadas.
 5. **Considerações finais:** síntese dos achados até o momento e encaminhamentos da investigação.
 6. **Referências** (padrão ABNT).
+
+
