@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Política Editorial"
 ---
 
@@ -35,5 +35,21 @@ A RCEH adere formalmente às *Diretrizes para uso de IAs em periódicos de hist�
 * **Preservação digital e DOI:** todos os trabalhos publicados recebem identificador persistente **DOI** depositado no repositório [Zenodo](https://zenodo.org/) (CERN/OpenAIRE), garantindo arquivamento e preservação digital de longo prazo.
 * **Política de privacidade:** os nomes e endereços de e-mail informados à RCEH são utilizados exclusivamente para os serviços editoriais do periódico e não serão disponibilizados para outras finalidades ou cedidos a terceiros.
 
+## Declaração de Acesso Aberto (Padrão DOAJ)
 
+A **RCEH — Revista Cearense de Estudos Históricos** é um periódico de Acesso Aberto Diamante que atende à definição internacional do DOAJ: todo o conteúdo é disponibilizado gratuitamente, de forma imediata e sem período de embargo ou exigência de cadastro para leitura. Qualquer pessoa usuária pode ler, baixar, copiar, distribuir, imprimir, pesquisar, criar links para os textos completos ou rastreá-los para indexação e mineração de dados para fins lícitos, sem custos para autores ou leitores (APC zero), respeitados os termos da licença **CC BY 4.0**.
 
+## Ética na Publicação, Antiplágio e Retratação
+
+A RCEH adota boas práticas éticas editoriais inspiradas nos princípios do *Committee on Publication Ethics* (COPE):
+
+* **Originalidade e triagem de similaridade:** todos os manuscritos devem ser inéditos e não estar sob avaliação simultânea em outro periódico. Na triagem inicial (*desk review*), a equipe editorial realiza verificação de similaridade e checagem de referências; casos de plágio, autoplágio, fabricação de dados ou omissão de conflitos de interesse resultam em rejeição imediata.
+* **Deveres das partes:** autores(as) respondem integralmente pela autoria, veracidade das fontes e licenciamento de imagens; pareceristas *ad hoc* obrigam-se ao sigilo dos manuscritos inéditos e à imparcialidade; a equipe editorial garante decisão fundamentada exclusivamente no mérito científico, sem discriminação de qualquer natureza.
+* **Correções e retratações:** erros factuais relevantes identificados após a publicação serão corrigidos por meio de **Errata** vinculada ao DOI original. Violações éticas graves comprovadas após a publicação resultarão em **Nota de Retratação** pública, mantendo o registro histórico acessível com indicação clara de retratação.
+
+## Preservação Digital
+
+Para assegurar a permanência, integridade e recuperação de longo prazo do acervo publicado, a RCEH adota preservação digital distribuída em duas camadas:
+
+* **Repositório Zenodo (CERN / OpenAIRE):** todos os textos publicados são depositados com identificador persistente **DOI** na comunidade oficial da revista no Zenodo ([https://zenodo.org/communities/rceh/records](https://zenodo.org/communities/rceh/records)), que mantém múltiplas cópias em servidores do CERN e expõe metadados via protocolo OAI-PMH.
+* **Repositório GitHub:** os arquivos-fonte em Quarto (`.qmd`), páginas HTML geradas e registros editoriais permanecem versionados publicamente em [https://github.com/walterfr/RCEH](https://github.com/walterfr/RCEH).
