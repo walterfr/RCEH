@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Sobre a Revista"
 ---
 
@@ -31,3 +31,8 @@ A RCEH adota o regime de **fluxo contínuo anual** (Volume único por ano civil 
 
 * [DatasFatosCE](https://walterfr.github.io/DatasFatosCE/) — Acervo e cronologia histórica sob responsabilidade de Walter Ferreira Rebouças.
 
+## Indexação e Serviços de Informação
+
+* **Repositório e Preservação Digital (DOI / OAI-PMH):** [Comunidade RCEH no Zenodo](https://zenodo.org/communities/rceh/records) (CERN / OpenAIRE).
+* **Indexação Acadêmica:** Google Acadêmico (metadados bibliográficos estruturados por artigo).
+* **Registros e Diretórios em Tramitação (após conclusão dos primeiros textos do Volume 1):** e-ISSN (CBISSN/IBICT), ROAD, Miguilim/Diadorim, Latindex, LivRe!, Sumários.org e DOAJ.
