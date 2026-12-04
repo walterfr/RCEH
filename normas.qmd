@@ -34,6 +34,13 @@ A extensão abaixo inclui resumo, notas e referências bibliográficas:
 * **Notas de rodapé e citações em língua estrangeira:** as notas de rodapé devem ser exclusivamente **explicativas**. Citações em outros idiomas presentes no corpo do texto devem trazer a tradução para o idioma do manuscrito em nota de rodapé, com indicação de autoria (ex.: `Tradução nossa.`).
 * **Imagens e direitos de uso:** figuras, mapas e fotografias devem ter resolução mínima de **300 dpi**, vir inseridas no texto com numeração, título, fonte completa e indicação de permissão ou licença de uso (domínio público, licença Creative Commons ou autorização expressa do detentor dos direitos).
 
+## Uso, Declaração e Citação de IA (Padrão ANPUH-Brasil)
+
+* **Alteração de imagens e traduções históricas:** não é permitido alterar imagens, desenhos ou documentos históricos com ferramentas de IA; traduções automáticas de documentos históricos devem ser revisadas por especialista no idioma e contexto.
+* **Declaração obrigatória na Folha de Rosto (e na seção de métodos/nota, quando aplicável):**  
+  > *"Este trabalho utilizou [indicar ferramentas e/ou recursos de IA] para [indicar finalidade]. Todo o conteúdo gerado ou apoiado por IA foi revisado, editado e aprovado pelo(s) autor(es) humano(s), que assume(m) total responsabilidade pelo conteúdo final."*
+* **Formato de citação de conteúdos/ferramentas de IA:** citar como fonte não recuperável no padrão `Nome da Empresa. (DD/MM/AAAA). Nome do produto [categoria da IA]. URL. Versão ou modelo. Prompt utilizado: "transcrição"` (ou parâmetros relevantes, quando aplicável).
+
 ## Estrutura Obrigatória
 
 O manuscrito deve conter: título no idioma original e em um segundo idioma; resumo (150 a 250 palavras) e de 3 a 5 palavras-chave em dois idiomas; introdução; desenvolvimento; considerações finais; e referências.
@@ -71,6 +78,7 @@ Para apoiar docentes da Educação Básica e estudantes de graduação na estrut
 4. **Discussão e resultados parciais:** análise preliminar fundamentada nas fontes trabalhadas.
 5. **Considerações finais:** síntese dos achados até o momento e encaminhamentos da investigação.
 6. **Referências** (padrão ABNT).
+
 
 
 

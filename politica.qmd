@@ -22,14 +22,18 @@ A RCEH incentiva o **autoarquivamento**: os autores podem depositar a versão fi
 
 Os manuscritos submetidos devem ser inéditos e não podem estar em avaliação simultânea em outro periódico. A identificação de plágio, autoplágio, fabricação ou falsificação de dados, bem como conflitos de interesse não declarados, acarretará rejeição imediata do texto (ou retratação formal, caso constatada após a publicação).
 
-## Política de Uso de Inteligência Artificial Generativa (IA)
+## Política de Uso de Inteligência Artificial (Adesão às Diretrizes ANPUH-Brasil)
 
-* **Uso permitido (mediante declaração obrigatória na Folha de Rosto):** apoio em revisão gramatical e ortográfica, tradução auxiliar, organização de referências e formatação de metadados.
-* **Uso proibido:** geração de análises historiográficas originais, fabricação ou simulação de fontes primárias, referências bibliográficas ou dados empíricos, bem como submissão de manuscritos ou pareceres produzidos integralmente por ferramentas de IA generativa.
+A RCEH adere formalmente às *Diretrizes para uso de IAs em periódicos de história* do Fórum de Editores de Periódicos da Área de História da ANPUH-Brasil ([DOI: 10.5281/zenodo.15985593](https://doi.org/10.5281/zenodo.15985593)), abrangendo sistemas de **IA Generativa**, **Processamento de Linguagem Natural (PLN)**, **IA de reconhecimento e análise** (OCR/HTR), **IA de recomendação/busca** e **algoritmos de visualização** (como Gephi e cartografia digital).
+
+* **Responsabilidade dos(as) autores(as):** somente humanos respondem pela autoria. Todo uso de IA deve ser declarado na Folha de Rosto — e detalhado no resumo, nos métodos ou em nota quando envolver conteúdo substancial ou procedimento metodológico. É proibido ocultar o uso de IA, fabricar fontes ou referências, gerar imagens/vídeos fora de experimento metodológico declarado ou alterar imagens e documentos históricos com IA (por risco de violação de direitos autorais). Traduções automáticas de documentos históricos devem ser obrigatoriamente revisadas por especialista.
+* **Responsabilidade dos(as) pareceristas *ad hoc*:** para preservar a confidencialidade e a originalidade dos manuscritos inéditos, **é proibido inserir ou compartilhar textos avaliados em plataformas de IA**. Caso utilize apoio de IA na verificação de originalidade ou na redação do parecer, o(a) parecerista deve informar obrigatoriamente no formulário de avaliação; a omissão poderá anular o parecer.
+* **Responsabilidade da equipe editorial:** a RCEH informa publicamente que pode utilizar motores de busca acadêmica, ferramentas de similaridade e recursos de apoio/IA na triagem inicial (prevenção de plágio) e na preparação de metadados, sempre sob supervisão humana.
 
 ## Preservação Digital e Política de Privacidade
 
 * **Preservação digital e DOI:** todos os trabalhos publicados recebem identificador persistente **DOI** depositado no repositório [Zenodo](https://zenodo.org/) (CERN/OpenAIRE), garantindo arquivamento e preservação digital de longo prazo.
 * **Política de privacidade:** os nomes e endereços de e-mail informados à RCEH são utilizados exclusivamente para os serviços editoriais do periódico e não serão disponibilizados para outras finalidades ou cedidos a terceiros.
+
 
 
