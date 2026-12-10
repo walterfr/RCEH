@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Submissões e Pareceristas"
 ---
 
@@ -22,3 +22,25 @@ A **RCEH — Revista Cearense de Estudos Históricos** mantém chamada aberta pe
 
 [Cadastro de Pareceristas ad hoc](https://forms.gle/o6trcg8i6oHJtZmQ9){.btn .btn-warning target="_blank"}
 
+## Perguntas Frequentes (FAQ)
+
+### A RCEH cobra alguma taxa para submeter ou publicar artigos?
+**Não — a RCEH é um periódico de Acesso Aberto Diamante e 100% gratuito.** Não há cobrança de taxa de submissão, avaliação editorial ou publicação (APC zero).
+
+### Estudantes de graduação podem publicar na RCEH?
+**Sim, em duas modalidades.** Na seção **Comunicações de Pesquisa**, graduandos(as) podem publicar individualmente ou em até 3 autores (com ou sem orientador); em **Artigos Científicos** e **Dossiês**, a participação de graduandos(as) ocorre em coautoria com orientador(a) mestre ou doutor(a).
+
+### Professores da Educação Básica podem enviar relatos de sala de aula?
+**Sim, na seção Relatos de Experiência.** Docentes da Educação Básica (individualmente ou em até 3 autores) podem submeter relatos de práticas de ensino de História entre 5 e 12 laudas utilizando o modelo próprio disponível na página de normas.
+
+### A revista aceita submissões em fluxo contínuo e quais idiomas são aceitos?
+**Sim, o fluxo de recebimento e publicação é contínuo anual, em português e espanhol.** Os textos aprovados passam a integrar imediatamente o volume vigente, sem espera pelo fechamento de número.
+
+### Como funciona a avaliação por pares na RCEH?
+**A avaliação é duplo-cega e escalonada conforme a titulação da autoria.** Textos de mestrandos, mestres, doutorandos e doutores são avaliados por pareceristas doutores(as); textos de graduandos, graduados e especialistas (incluindo *Relatos de Experiência*) são avaliados por mestrandos, mestres, doutorandos ou doutores, sempre preservando o anonimato das partes.
+
+### Os textos publicados na RCEH recebem DOI?
+**Sim, todo texto publicado recebe identificador persistente DOI via Zenodo.** Além do DOI individual, a versão final em PDF fica preservada na comunidade oficial da revista no repositório.
+
+### É permitido usar Inteligência Artificial na elaboração dos textos?
+**Apenas como apoio técnico declarado, nunca em substituição à autoria acadêmica.** A RCEH adota as Diretrizes de IA da ANPUH-Brasil, exigindo declaração transparente na Folha de Rosto e vedando o envio de manuscritos inéditos a plataformas de IA durante o processo avaliativo.
