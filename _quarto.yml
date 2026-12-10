@@ -1,4 +1,7 @@
 project:
+  resources:
+    - googledfd3c8ef77f6dd7a.html
+    - robots.txt
   type: website
   output-dir: _site
 
