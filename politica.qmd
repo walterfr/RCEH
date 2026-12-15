@@ -53,3 +53,7 @@ Para assegurar a permanência, integridade e recuperação de longo prazo do ace
 
 * **Repositório Zenodo (CERN / OpenAIRE):** todos os textos publicados são depositados com identificador persistente **DOI** na comunidade oficial da revista no Zenodo ([https://zenodo.org/communities/rceh/records](https://zenodo.org/communities/rceh/records)), que mantém múltiplas cópias em servidores do CERN e expõe metadados via protocolo OAI-PMH.
 * **Repositório GitHub:** os arquivos-fonte em Quarto (`.qmd`), páginas HTML geradas e registros editoriais permanecem versionados publicamente em [https://github.com/walterfr/RCEH](https://github.com/walterfr/RCEH).
+
+## Periodicidade
+
+* **Volume 1 inaugural (2026–2027):** iniciado em dezembro de 2026, o primeiro volume da RCEH estende-se excepcionalmente pelo biênio 2026–2027 em fluxo contínuo, passando os volumes subsequentes a acompanhar o ano civil (janeiro a dezembro).
