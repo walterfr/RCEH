@@ -43,4 +43,4 @@ A **RCEH — Revista Cearense de Estudos Históricos** mantém chamada aberta pe
 **Sim, todo texto publicado recebe identificador persistente DOI via Zenodo.** Além do DOI individual, a versão final em PDF fica preservada na comunidade oficial da revista no repositório.
 
 ### É permitido usar Inteligência Artificial na elaboração dos textos?
-**Apenas como apoio técnico declarado, nunca em substituição à autoria acadêmica.** A RCEH adota as Diretrizes de IA da ANPUH-Brasil, exigindo declaração transparente na Folha de Rosto e vedando o envio de manuscritos inéditos a plataformas de IA durante o processo avaliativo.
+**Apenas como apoio técnico declarado, sob supervisão e revisão humana integral.** A RCEH adota as Diretrizes de IA da ANPUH-Brasil, as Portarias CNPq nº 2.664/2026 e nº 3.004/2026, a Portaria CAPES nº 494/2026 e a Resolução CNE/CP nº 1/2026: ferramentas de IA Generativa (IAG) ou Preditiva (IAP) devem ser declaradas na Folha de Rosto e no texto (ferramenta, versão, fase e finalidade), sendo vedada a inserção de manuscritos inéditos ou dados pessoais de estudantes em plataformas abertas de IA.
