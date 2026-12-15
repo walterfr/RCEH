@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Normas para Autores"
 ---
 
@@ -79,6 +79,5 @@ Para apoiar docentes da Educação Básica e estudantes de graduação na estrut
 5. **Considerações finais:** síntese dos achados até o momento e encaminhamentos da investigação.
 6. **Referências** (padrão ABNT).
 
-
-
-
+## Uso de Inteligência Artificial
+* **Declaração de Inteligência Artificial (IAG e IAP):** caso tenha utilizado ferramentas de IA generativa ou preditiva em qualquer etapa, informe obrigatoriamente na Folha de Rosto e no manuscrito a **ferramenta, versão, fase e finalidade de uso**, atestando revisão humana integral (conforme diretrizes da ANPUH-Brasil, Portarias CNPq nº 2.664/2026 e nº 3.004/2026, Portaria CAPES nº 494/2026 e Resolução CNE/CP nº 1/2026).
