@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://walterfr.github.io/RCEH/sitemap.xml
+Sitemap: https://walterfr.com.br/RCEH/sitemap.xml

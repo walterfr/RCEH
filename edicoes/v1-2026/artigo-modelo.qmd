@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Título Completo do Artigo Modelo"
 author:
   - name: "Nome do Autor Principal"
@@ -18,7 +18,7 @@ citation:
   page-first: 1
   page-last: 20
   doi: "10.5281/zenodo.XXXXXXX"
-  url: "https://walterfr.github.io/RCEH/edicoes/v1-2026/artigo-modelo.html"
+  url: "https://walterfr.com.br/RCEH/edicoes/v1-2026/artigo-modelo.html"
   pdf-url: "https://zenodo.org/records/XXXXXXX/files/artigo-modelo.pdf"
   # issn: "XXXX-XXXX" # Descomentar após atribuição pelo CBISSN/IBICT
 ---

@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Expediente"
 ---
 
@@ -12,7 +12,7 @@ title: "Expediente"
 | **Idiomas** | Português e Espanhol |
 | **Licença de Acesso Aberto** | [Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.pt-br) |
 | **E-mail Editorial** | [walterfr@gmail.com](mailto:walterfr@gmail.com) |
-| **Site Oficial** | <https://walterfr.github.io/RCEH/> |
+| **Site Oficial** | <https://walterfr.com.br/RCEH/> |
 | **Repositório Oficial** | <https://github.com/walterfr/RCEH> |
 
 ## Equipe Editorial

@@ -1,4 +1,4 @@
-﻿---
+---
 title: "RCEH — Links Oficiais"
 pagetitle: "Links Oficiais — RCEH"
 page-layout: full
@@ -102,13 +102,13 @@ toc: false
     <a class="rceh-bio-btn" href="https://forms.gle/o6trcg8i6oHJtZmQ9" target="_blank" rel="noopener">
       Seja Parecerista ad hoc
     </a>
-    <a class="rceh-bio-btn" href="https://walterfr.github.io/RCEH/" target="_blank" rel="noopener">
+    <a class="rceh-bio-btn" href="https://walterfr.com.br/RCEH/" target="_blank" rel="noopener">
       Site Oficial da RCEH
     </a>
-    <a class="rceh-bio-btn" href="https://walterfr.github.io/RCEH/normas.html" target="_blank" rel="noopener">
+    <a class="rceh-bio-btn" href="https://walterfr.com.br/RCEH/normas.html" target="_blank" rel="noopener">
       Normas para Autores e Templates (.docx)
     </a>
-    <a class="rceh-bio-btn" href="https://walterfr.github.io/RCEH/edicoes/v1-2026/index.html" target="_blank" rel="noopener">
+    <a class="rceh-bio-btn" href="https://walterfr.com.br/RCEH/edicoes/v1-2026/index.html" target="_blank" rel="noopener">
       Volume 1 (2026) — Publicações
     </a>
     <a class="rceh-bio-btn" href="https://www.instagram.com/revistaceh" target="_blank" rel="noopener">

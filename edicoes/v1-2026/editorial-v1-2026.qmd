@@ -1,4 +1,4 @@
-﻿---
+---
 title: "Editorial de Lançamento: Ampliar o Acesso, Dialogar com a Sala de Aula e Formar Novos Pesquisadores"
 author:
   - name: "Walter Ferreira Rebouças"
@@ -17,7 +17,7 @@ citation:
   container-title: "RCEH — Revista Cearense de Estudos Históricos"
   volume: 1
   doi: "10.5281/zenodo.24450646"
-  url: "https://walterfr.github.io/RCEH/edicoes/v1-2026/editorial-v1-2026.html"
+  url: "https://walterfr.com.br/RCEH/edicoes/v1-2026/editorial-v1-2026.html"
   pdf-url: "https://zenodo.org/records/24450646/files/RCEH-2026-ED01_final.pdf"
 ---
 
@@ -45,4 +45,4 @@ Fortaleza – CE, Brasil, 2026
 
 ## Como citar este editorial (ABNT)
 
-REBOUÇAS, Walter Ferreira. Editorial de Lançamento: Ampliar o Acesso, Dialogar com a Sala de Aula e Formar Novos Pesquisadores. **RCEH — Revista Cearense de Estudos Históricos**, Fortaleza, v. 1, Ano 2026. DOI: [10.5281/zenodo.24450646](https://doi.org/10.5281/zenodo.24450646). Disponível em: &lt;<https://walterfr.github.io/RCEH/edicoes/v1-2026/editorial-v1-2026.html>&gt;.
+REBOUÇAS, Walter Ferreira. Editorial de Lançamento: Ampliar o Acesso, Dialogar com a Sala de Aula e Formar Novos Pesquisadores. **RCEH — Revista Cearense de Estudos Históricos**, Fortaleza, v. 1, Ano 2026. DOI: [10.5281/zenodo.24450646](https://doi.org/10.5281/zenodo.24450646). Disponível em: &lt;<https://walterfr.com.br/RCEH/edicoes/v1-2026/editorial-v1-2026.html>&gt;.
