@@ -33,6 +33,7 @@ A RCEH adota o regime de **fluxo contínuo anual** (Volume único por ano civil 
 
 ## Indexação e Serviços de Informação
 
-* **Repositório e Preservação Digital (DOI / OAI-PMH):** [Comunidade RCEH no Zenodo](https://zenodo.org/communities/rceh/records) (CERN / OpenAIRE).
-* **Indexação Acadêmica:** Google Acadêmico (metadados bibliográficos estruturados por artigo).
-* **Registros e Diretórios em Tramitação (após conclusão dos primeiros textos do Volume 1):** e-ISSN (CBISSN/IBICT), ROAD, Miguilim/Diadorim, Latindex, LivRe!, Sumários.org e DOAJ.
+* **Repositório, DOI e Preservação Digital (OAI-PMH):** [Comunidade RCEH no Zenodo](https://zenodo.org/communities/rceh/records) (CERN / OpenAIRE / BASE).
+* **Indexação e Dados Abertos:** Google Acadêmico, OpenAlex (via DataCite/Zenodo) e [Wikidata (Q142642712)](https://www.wikidata.org/wiki/Q142642712).
+* **Adesões e Boas Práticas:** Signatária da [Declaração DORA](https://walterfr.com.br/RCEH/politica.html#dora) e alinhada às diretrizes de IA da ANPUH-Brasil, CNPq, CAPES e MEC/CNE.
+* **Registros e Diretórios em Tramitação (após conclusão dos primeiros textos do Volume 1):** e-ISSN (CBISSN/IBICT), ROAD, Miguilim/Diadorim, Latindex, LivRe!, Sumários.org, Scilit e DOAJ.
