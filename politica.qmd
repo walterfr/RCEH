@@ -64,4 +64,6 @@ Para assegurar a permanência, integridade e recuperação de longo prazo do ace
 A **RCEH — Revista Cearense de Estudos Históricos** declara adesão pública à **Declaração de São Francisco sobre Avaliação da Pesquisa (DORA)** e compromete-se com princípios de avaliação científica responsável. Na avaliação por pares e na política editorial, os manuscritos são julgados exclusivamente por seu mérito historiográfico, rigor metodológico, solidez documental e relevância acadêmica, rejeitando o uso reducionista de métricas baseadas em periódicos (como fator de impacto) como substituto da qualidade intrínseca de cada pesquisa.
 
 
-[[dora-signatory.png]{width=220px fig-alt="Signatory of DORA"}](https://sfdora.org/){target="_blank"}
+~~~{=html}
+<p><a href="https://sfdora.org/" target="_blank" rel="noopener"><img src="dora-signatory.png" alt="Signatory of DORA" style="width: 220px; height: auto;"></a></p>
+~~~
