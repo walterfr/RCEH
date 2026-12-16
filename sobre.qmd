@@ -37,3 +37,20 @@ A RCEH adota o regime de **fluxo contínuo anual** (Volume único por ano civil 
 * **Indexação e Dados Abertos:** Google Acadêmico, OpenAlex (via DataCite/Zenodo) e [Wikidata (Q142642712)](https://www.wikidata.org/wiki/Q142642712).
 * **Adesões e Boas Práticas:** Signatária da [Declaração DORA](https://walterfr.com.br/RCEH/politica.html#dora) e alinhada às diretrizes de IA da ANPUH-Brasil, CNPq, CAPES e MEC/CNE.
 * **Registros e Diretórios em Tramitação (após conclusão dos primeiros textos do Volume 1):** e-ISSN (CBISSN/IBICT), ROAD, Miguilim/Diadorim, Latindex, LivRe!, Sumários.org, Scilit e DOAJ.
+
+~~~{=html}
+<div class="rceh-indexadores-grid" style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-around; gap:24px; background:#ffffff; border:1px solid #e2e8f0; border-radius:10px; padding:18px 22px; margin-top:16px;">
+  <a href="https://zenodo.org/communities/rceh/records" target="_blank" rel="noopener" title="Comunidade RCEH no Zenodo">
+    <img src="zenodo-logo.svg" alt="Zenodo" style="height:44px; width:auto;">
+  </a>
+  <a href="https://www.wikidata.org/wiki/Q142642712" target="_blank" rel="noopener" title="RCEH no Wikidata (Q142642712)">
+    <img src="wikidata-logo.svg" alt="Wikidata" style="height:44px; width:auto;">
+  </a>
+  <a href="https://openalex.org/" target="_blank" rel="noopener" title="OpenAlex (via DataCite/Zenodo)">
+    <img src="openalex-logo.png" alt="OpenAlex" style="height:40px; width:auto;">
+  </a>
+  <a href="https://walterfr.com.br/RCEH/politica.html#dora" title="Signatária da Declaração DORA">
+    <img src="dora-signatory.png" alt="Signatory of DORA" style="height:46px; width:auto;">
+  </a>
+</div>
+~~~
