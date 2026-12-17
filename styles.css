@@ -334,3 +334,24 @@ figcaption,
     overflow-x: auto;
   }
 }
+
+/* Botões de formulário (submissões): barro, no lugar do laranja padrão */
+.btn-warning,
+.btn-warning:visited {
+  background-color: var(--rceh-barro);
+  border-color: var(--rceh-barro);
+  color: var(--rceh-branco-papel);
+}
+
+.btn-warning:hover,
+.btn-warning:focus {
+  background-color: var(--rceh-nanquim);
+  border-color: var(--rceh-nanquim);
+  color: var(--rceh-branco-papel);
+}
+
+/* Exemplos em código dentro de listas quebram linha no celular */
+li code:not(.sourceCode) {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
