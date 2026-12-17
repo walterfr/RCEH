@@ -1,117 +1,176 @@
-﻿@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:ital,wght@0,500;0,700;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap');
+/* RCEH · identidade Traçado (dezembro de 2026)
+   Cores e fontes do manual. A versão anterior está no ramo backup/identidade-antiga. */
+@import url("https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Alegreya+SC:wght@500;700&family=Alegreya+Sans:wght@400;500;700&display=swap");
 
 :root {
-  --rceh-azul: #162447;
-  --rceh-azul-medio: #1f3566;
-  --rceh-dourado: #c59b27;
-  --rceh-fundo-suave: #f7f8fb;
-  --rceh-borda: #e2e6f0;
+  --rceh-nanquim: #1E2421;
+  --rceh-barro: #9E3F24;
+  --rceh-barro-escuro: #C9775A;
+  --rceh-papel: #F5F1E8;
+  --rceh-areia: #E3DACB;
+  --rceh-pedra: #6E6A60;
+  --rceh-branco-papel: #FFFDF8;
+  --rceh-serifa: "Alegreya", Georgia, serif;
+  --rceh-versalete: "Alegreya SC", "Alegreya", Georgia, serif;
+  --rceh-sem-serifa: "Alegreya Sans", "Segoe UI", Arial, sans-serif;
 }
 
 body {
-  font-family: "Source Serif 4", Georgia, serif;
-  color: #1e293b;
-  line-height: 1.75;
+  font-family: var(--rceh-serifa);
+  font-size: 1.0625rem;
+  color: var(--rceh-nanquim);
+  background: var(--rceh-papel);
+  line-height: 1.65;
 }
 
 h1, h2, h3, h4 {
-  font-family: "Lora", Georgia, serif;
-  color: var(--rceh-azul);
+  font-family: var(--rceh-serifa);
+  font-weight: 500;
+  color: var(--rceh-nanquim);
+}
+
+h2 {
+  border-bottom: 1px solid var(--rceh-areia);
+  padding-bottom: 0.3rem;
+}
+
+a {
+  color: var(--rceh-barro);
+  text-underline-offset: 3px;
+}
+
+a:hover {
+  color: var(--rceh-nanquim);
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid var(--rceh-areia);
+  opacity: 1;
 }
 
 /* Barra de navegação */
 .navbar {
-  background-color: var(--rceh-azul) !important;
-  border-bottom: 3px solid var(--rceh-dourado);
-  font-family: "Inter", sans-serif;
-  padding: 0.7rem 1rem;
+  background-color: var(--rceh-papel) !important;
+  border-bottom: 1px solid var(--rceh-nanquim);
+  font-family: var(--rceh-sem-serifa);
+  padding: 0.55rem 1rem;
 }
 
-.navbar .navbar-brand,
+.navbar .navbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.navbar .navbar-brand img,
+.navbar .navbar-logo {
+  max-height: 34px;
+  width: auto;
+}
+
+.navbar .navbar-title {
+  font-family: var(--rceh-versalete);
+  font-weight: 700;
+  font-size: 1.35rem;
+  letter-spacing: 0.06em;
+  color: var(--rceh-nanquim) !important;
+}
+
 .navbar .nav-link,
 .navbar .menu-text,
 .navbar .bi {
-  color: #ffffff !important;
+  color: var(--rceh-nanquim) !important;
 }
 
 .navbar .nav-link:hover,
-.navbar .nav-link.active,
-.navbar .navbar-brand:hover {
-  color: #f6d57a !important;
+.navbar .nav-link.active {
+  color: var(--rceh-barro) !important;
+}
+
+.navbar .nav-link.active .menu-text {
+  color: var(--rceh-barro) !important;
+  border-bottom: 2px solid var(--rceh-barro);
 }
 
 .navbar .dropdown-menu {
-  background-color: #ffffff;
-  border: 1px solid var(--rceh-borda);
+  background-color: var(--rceh-branco-papel);
+  border: 1px solid var(--rceh-areia);
+  border-radius: 2px;
 }
 
 .navbar .dropdown-item {
-  color: var(--rceh-azul) !important;
+  color: var(--rceh-nanquim) !important;
+  font-family: var(--rceh-sem-serifa);
 }
 
 .navbar .dropdown-item:hover {
-  background-color: var(--rceh-fundo-suave);
+  background-color: var(--rceh-areia);
 }
 
-/* Hero Banner da Capa */
+/* Abertura da página inicial */
 .hero-rceh {
-  background: linear-gradient(135deg, #162447 0%, #233b70 100%);
-  color: #ffffff;
-  padding: 3rem 2.2rem;
-  border-radius: 10px;
-  border-left: 6px solid var(--rceh-dourado);
-  margin: 1rem 0 2.2rem 0;
-  box-shadow: 0 10px 25px rgba(22, 36, 71, 0.14);
+  background: transparent;
+  color: var(--rceh-nanquim);
+  padding: 2.2rem 0 2rem 0;
+  border-top: 3px solid var(--rceh-nanquim);
+  border-bottom: 1px solid var(--rceh-areia);
+  margin: 0.5rem 0 2.2rem 0;
 }
 
 .hero-rceh .sigla p,
 .hero-rceh .sigla {
-  font-family: "Inter", sans-serif;
-  font-size: 0.85rem;
-  font-weight: 700;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: #f6d57a;
-  margin: 0 0 0.4rem 0;
+  font-family: var(--rceh-versalete);
+  font-size: 0.95rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  color: var(--rceh-barro);
+  margin: 0 0 0.6rem 0;
 }
 
 .hero-rceh h1 {
-  color: #ffffff !important;
-  font-size: 2.2rem;
-  margin: 0 0 0.75rem 0;
+  color: var(--rceh-nanquim) !important;
+  font-size: 2.6rem;
+  font-weight: 500;
+  line-height: 1.15;
+  margin: 0 0 0.9rem 0;
   border: none;
+  max-width: 820px;
 }
 
 .hero-rceh > p {
-  font-size: 1.08rem;
-  color: #e2e8f0;
+  font-size: 1.15rem;
+  color: var(--rceh-nanquim);
   max-width: 720px;
   margin-bottom: 1.3rem;
 }
 
-/* Selos sem quebra no meio */
+/* Selos: texto corrido em sem serifa, separados por fios */
 .badges-rceh,
 .badges-rceh > p {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.5rem;
-  margin: 0 0 1.4rem 0;
+  gap: 0.35rem 0;
+  margin: 0 0 1.6rem 0;
 }
 
 .badge-rceh {
   display: inline-block;
   white-space: nowrap;
-  font-family: "Inter", sans-serif;
-  font-size: 0.78rem;
-  font-weight: 600;
-  padding: 0.3rem 0.7rem;
-  border-radius: 999px;
-  background: rgba(255, 255, 255, 0.13);
-  border: 1px solid rgba(255, 255, 255, 0.25);
-  color: #ffffff;
+  font-family: var(--rceh-sem-serifa);
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: var(--rceh-pedra);
+  padding: 0 0.85rem;
+  border-left: 1px solid var(--rceh-areia);
 }
 
-/* Botões de ação sem sobreposição */
+.badge-rceh:first-child {
+  padding-left: 0;
+  border-left: none;
+}
+
+/* Botões de ação */
 .acoes-rceh,
 .acoes-rceh > p {
   display: flex;
@@ -124,31 +183,34 @@ h1, h2, h3, h4 {
 .btn-rceh-secundario {
   display: inline-block;
   box-sizing: border-box;
-  font-family: "Inter", sans-serif;
-  font-weight: 600;
-  font-size: 0.92rem;
-  padding: 0.7rem 1.25rem;
-  border-radius: 6px;
+  font-family: var(--rceh-sem-serifa);
+  font-weight: 700;
+  font-size: 0.95rem;
+  padding: 0.65rem 1.2rem;
+  border-radius: 2px;
   text-decoration: none;
   text-align: center;
 }
 
 .btn-rceh-primario {
-  background-color: var(--rceh-dourado);
-  color: #111827 !important;
+  background-color: var(--rceh-barro);
+  border: 1px solid var(--rceh-barro);
+  color: var(--rceh-branco-papel) !important;
 }
 
 .btn-rceh-primario:hover {
-  background-color: #d8ae37;
+  background-color: var(--rceh-nanquim);
+  border-color: var(--rceh-nanquim);
 }
 
 .btn-rceh-secundario {
-  border: 1px solid rgba(255, 255, 255, 0.65);
-  color: #ffffff !important;
+  border: 1px solid var(--rceh-nanquim);
+  color: var(--rceh-nanquim) !important;
 }
 
 .btn-rceh-secundario:hover {
-  background-color: rgba(255, 255, 255, 0.12);
+  background-color: var(--rceh-nanquim);
+  color: var(--rceh-papel) !important;
 }
 
 /* Grade de cartões */
@@ -160,31 +222,30 @@ h1, h2, h3, h4 {
 }
 
 .rceh-card {
-  background: #ffffff;
-  border: 1px solid var(--rceh-borda);
-  border-top: 4px solid var(--rceh-azul);
-  border-radius: 8px;
-  padding: 1.3rem;
-  box-shadow: 0 3px 10px rgba(15, 23, 42, 0.04);
+  background: var(--rceh-branco-papel);
+  border: 1px solid var(--rceh-areia);
+  border-top: 3px solid var(--rceh-nanquim);
+  border-radius: 2px;
+  padding: 1.2rem 1.3rem;
 }
 
 .rceh-card h3 {
-  font-size: 1.12rem;
+  font-size: 1.2rem;
   margin-top: 0;
   margin-bottom: 0.5rem;
 }
 
 .rceh-card p {
-  font-size: 0.95rem;
-  color: #475569;
+  font-size: 0.98rem;
+  color: var(--rceh-nanquim);
   margin-bottom: 0.9rem;
 }
 
 .rceh-card a {
-  font-family: "Inter", sans-serif;
-  font-size: 0.88rem;
-  font-weight: 600;
-  color: var(--rceh-azul-medio);
+  font-family: var(--rceh-sem-serifa);
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--rceh-barro);
   text-decoration: none;
 }
 
@@ -193,32 +254,67 @@ h1, h2, h3, h4 {
 }
 
 .callout-rceh {
-  border-left: 4px solid var(--rceh-dourado);
-  background-color: var(--rceh-fundo-suave);
+  border-left: 3px solid var(--rceh-barro);
+  background-color: var(--rceh-branco-papel);
   padding: 1rem 1.25rem;
-  border-radius: 0 6px 6px 0;
+  border-radius: 0 2px 2px 0;
   margin: 1.5rem 0;
 }
 
-/* Ajustes responsivos para celulares */
+/* Faixa de selos e indexadores */
+.rceh-home-selos,
+.rceh-indexadores-grid {
+  background: var(--rceh-branco-papel) !important;
+  border: 1px solid var(--rceh-areia) !important;
+  border-radius: 2px !important;
+}
+
+.rceh-home-selos > p {
+  font-family: var(--rceh-versalete);
+  color: var(--rceh-pedra) !important;
+}
+
+/* Tabelas, legendas e rodapé */
+table {
+  border-color: var(--rceh-areia);
+}
+
+thead th {
+  font-family: var(--rceh-sem-serifa);
+  border-bottom: 1px solid var(--rceh-nanquim) !important;
+}
+
+figcaption,
+.figure-caption,
+.quarto-title-meta,
+.nav-footer {
+  font-family: var(--rceh-sem-serifa);
+  color: var(--rceh-pedra);
+}
+
+.nav-footer {
+  border-top: 1px solid var(--rceh-areia);
+  font-size: 0.88rem;
+}
+
+/* Ajustes para celulares */
 @media (max-width: 640px) {
   .hero-rceh {
-    padding: 1.5rem 1.15rem;
-    margin: 0.5rem 0 1.4rem 0;
+    padding: 1.4rem 0 1.4rem 0;
+    margin: 0.3rem 0 1.4rem 0;
   }
 
   .hero-rceh h1 {
-    font-size: 1.5rem;
-    line-height: 1.25;
+    font-size: 1.75rem;
+    line-height: 1.2;
   }
 
   .hero-rceh > p {
-    font-size: 0.98rem;
+    font-size: 1.02rem;
   }
 
   .badge-rceh {
-    font-size: 0.74rem;
-    padding: 0.25rem 0.6rem;
+    font-size: 0.82rem;
   }
 
   .acoes-rceh,

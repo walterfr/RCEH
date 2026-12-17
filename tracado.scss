@@ -1,0 +1,34 @@
+/*-- scss:defaults --*/
+// RCEH · identidade Traçado (dezembro de 2026)
+$rceh-nanquim: #1E2421;
+$rceh-barro: #9E3F24;
+$rceh-papel: #F5F1E8;
+$rceh-areia: #E3DACB;
+$rceh-pedra: #6E6A60;
+$rceh-branco-papel: #FFFDF8;
+
+$primary: $rceh-barro;
+$secondary: $rceh-pedra;
+$dark: $rceh-nanquim;
+$light: $rceh-areia;
+$body-bg: $rceh-papel;
+$body-color: $rceh-nanquim;
+$link-color: $rceh-barro;
+$link-hover-color: $rceh-nanquim;
+
+$navbar-bg: $rceh-papel;
+$navbar-fg: $rceh-nanquim;
+$navbar-hl: $rceh-barro;
+$footer-bg: $rceh-papel;
+$footer-fg: $rceh-pedra;
+
+$font-family-sans-serif: "Alegreya Sans", "Segoe UI", Arial, sans-serif;
+$font-family-serif: "Alegreya", Georgia, serif;
+$font-family-base: $font-family-serif;
+$headings-font-family: $font-family-serif;
+$headings-font-weight: 500;
+$headings-color: $rceh-nanquim;
+$border-color: $rceh-areia;
+$border-radius: 2px;
+$border-radius-sm: 2px;
+$border-radius-lg: 3px;

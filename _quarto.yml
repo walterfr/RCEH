@@ -2,6 +2,7 @@ project:
   resources:
     - googledfd3c8ef77f6dd7a.html
     - robots.txt
+    - imagens/
   type: website
   output-dir: _site
 
@@ -10,7 +11,17 @@ website:
   description: "Periódico científico de acesso aberto diamante dedicado à História do Ceará, do Nordeste e diálogos historiográficos."
   site-url: "https://walterfr.com.br/RCEH/"
   repo-url: "https://github.com/walterfr/RCEH"
+  favicon: imagens/favicon.svg
+  image: imagens/compartilhamento-1200x630.png
+  open-graph:
+    locale: pt_BR
+    site-name: "RCEH — Revista Cearense de Estudos Históricos"
+  twitter-card:
+    card-style: summary_large_image
   navbar:
+    title: "RCEH"
+    logo: imagens/rceh-simbolo-positivo.svg
+    logo-alt: "Símbolo da RCEH"
     left:
       - text: "Início"
         href: index.qmd
@@ -32,9 +43,14 @@ website:
     left: "RCEH — Revista Cearense de Estudos Históricos | Fluxo contínuo anual"
     right: "Licença CC BY 4.0 | Acesso Aberto Diamante"
 
+image: imagens/compartilhamento-1200x630.png
+
 format:
   html:
-    theme: cosmo
+    theme:
+      - cosmo
+      - tracado.scss
     css: styles.css
+    include-in-header: cabecalho.html
     toc: true
     lang: pt

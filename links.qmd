@@ -7,11 +7,12 @@ toc: false
 
 ~~~{=html}
 <style>
+  /* RCEH · identidade Traçado (dezembro de 2026) */
   #quarto-header, .quarto-title-block, footer.footer {
     display: none !important;
   }
   body {
-    background: #0f1a36 !important;
+    background: #F5F1E8 !important;
   }
   main.content {
     max-width: 520px !important;
@@ -19,75 +20,86 @@ toc: false
     padding: 2rem 1rem 3rem !important;
   }
   .rceh-bio-card {
-    background: #162447;
-    border: 1px solid rgba(197, 155, 39, 0.35);
-    border-top: 5px solid #c59b27;
-    border-radius: 16px;
+    background: #FFFDF8;
+    border: 1px solid #E3DACB;
+    border-top: 3px solid #1E2421;
+    border-radius: 2px;
     padding: 2rem 1.4rem;
     text-align: center;
-    color: #f8f9fa;
-    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+    color: #1E2421;
+  }
+  .rceh-bio-simbolo {
+    display: block;
+    width: 64px;
+    height: auto;
+    margin: 0 auto 1rem;
   }
   .rceh-bio-sigla {
     display: inline-block;
-    font-size: 0.78rem;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-    color: #c59b27;
-    font-weight: 700;
+    font-family: "Alegreya SC", "Alegreya", Georgia, serif;
+    font-size: 0.92rem;
+    letter-spacing: 0.08em;
+    color: #9E3F24;
+    font-weight: 500;
     margin-bottom: 0.5rem;
   }
   .rceh-bio-card h1 {
-    font-size: 1.45rem;
-    color: #ffffff;
+    font-family: "Alegreya", Georgia, serif;
+    font-weight: 500;
+    font-size: 1.6rem;
+    color: #1E2421;
     margin: 0 0 0.6rem;
-    line-height: 1.25;
+    line-height: 1.2;
     border: none;
   }
   .rceh-bio-desc {
-    font-size: 0.92rem;
-    color: #d6dde8;
+    font-size: 0.98rem;
+    color: #6E6A60;
     margin-bottom: 1.6rem;
     line-height: 1.45;
   }
   .rceh-bio-links {
     display: flex;
     flex-direction: column;
-    gap: 0.75rem;
+    gap: 0.65rem;
   }
   .rceh-bio-btn {
     display: block;
-    padding: 0.95rem 1.1rem;
-    border-radius: 10px;
+    padding: 0.9rem 1.1rem;
+    border-radius: 2px;
     text-decoration: none !important;
-    font-weight: 600;
-    font-size: 0.98rem;
-    transition: transform 0.15s ease, background 0.15s ease;
-    border: 1px solid rgba(197, 155, 39, 0.55);
-    background: #1f3566;
-    color: #ffffff !important;
+    font-family: "Alegreya Sans", "Segoe UI", Arial, sans-serif;
+    font-weight: 500;
+    font-size: 1rem;
+    transition: background 0.15s ease, color 0.15s ease;
+    border: 1px solid #1E2421;
+    background: transparent;
+    color: #1E2421 !important;
   }
   .rceh-bio-btn:hover {
-    background: #284482;
-    transform: translateY(-1px);
+    background: #1E2421;
+    color: #F5F1E8 !important;
   }
   .rceh-bio-btn.destaque {
-    background: #c59b27;
-    color: #162447 !important;
-    border-color: #c59b27;
+    background: #9E3F24;
+    color: #FFFDF8 !important;
+    border-color: #9E3F24;
     font-weight: 700;
   }
   .rceh-bio-btn.destaque:hover {
-    background: #d4aa32;
+    background: #1E2421;
+    border-color: #1E2421;
   }
   .rceh-bio-foot {
     margin-top: 1.5rem;
-    font-size: 0.8rem;
-    color: #9fb0cc;
+    font-family: "Alegreya Sans", "Segoe UI", Arial, sans-serif;
+    font-size: 0.85rem;
+    color: #6E6A60;
   }
 </style>
 
 <div class="rceh-bio-card">
+  <img class="rceh-bio-simbolo" src="imagens/rceh-simbolo-positivo.svg" alt="Símbolo da RCEH">
   <div class="rceh-bio-sigla">Acesso Aberto Diamante • Taxa Zero</div>
   <h1>RCEH — Revista Cearense de Estudos Históricos</h1>
   <p class="rceh-bio-desc">
