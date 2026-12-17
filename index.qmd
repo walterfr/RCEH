@@ -21,16 +21,16 @@ Publicação acadêmica dedicada à pesquisa histórica, abrangendo teoria, hist
 
 ::: {.acoes-rceh}
 [Submeter Manuscrito](submissoes.qmd){.btn-rceh-primario}
-[Acessar Volume 1 (2026)](edicoes/v1-2026/index.qmd){.btn-rceh-secundario}
+[Acessar Volume 1 (2026–2027)](edicoes/v1-2026/index.qmd){.btn-rceh-secundario}
 :::
 :::
 
 ::: {.rceh-grid}
 ::: {.rceh-card}
-### Volume 1 — Ano 2026
+### Volume 1 — 2026–2027
 Número inaugural em preparação sob regime de fluxo contínuo anual, com preservação digital e DOI via Zenodo.
 
-[Ver edição atual →](edicoes/v1-2026/index.qmd)
+[Ver Volume Atual →](edicoes/v1-2026/index.qmd)
 :::
 
 ::: {.rceh-card}
@@ -72,7 +72,7 @@ Entre as abordagens e linhas temáticas privilegiadas estão **espacialidades**,
       <img src="wikidata-logo.svg" alt="Wikidata" style="height:38px; width:auto;">
     </a>
     <a href="https://openalex.org/" target="_blank" rel="noopener" title="OpenAlex (via DataCite/Zenodo)">
-      <img src="openalex-logo.png" alt="OpenAlex" style="height:34px; width:auto;">
+      <img src="openalex-logo.png" alt="OpenAlex" style="height:34px; width:auto; mix-blend-mode:multiply;">
     </a>
     <a href="https://walterfr.com.br/RCEH/politica.html#dora" title="Signatária da Declaração DORA">
       <img src="dora-signatory.png" alt="Signatory of DORA" style="height:40px; width:auto;">

@@ -25,7 +25,7 @@ website:
     left:
       - text: "Início"
         href: index.qmd
-      - text: "Edição Atual"
+      - text: "Volume Atual"
         href: edicoes/v1-2026/index.qmd
       - text: "Sobre"
         menu:
