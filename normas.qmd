@@ -44,6 +44,8 @@ A extensão abaixo inclui resumo, notas e referências bibliográficas:
 * **Formato de citação de conteúdos/ferramentas de IA:** quando aplicável, citar como fonte não recuperável no corpo do texto e/ou em nota metodológica, indicando o sistema, a versão e a data da consulta.
 ## Estrutura Obrigatória
 
+* **Resumo em inglês (*Abstract* — recomendado):** para ampliar a visibilidade internacional e preparar a RCEH para indexadores como o **ERIH PLUS (erih+)**, recomenda-se que o segundo idioma do título, resumo (150–250 palavras) e palavras-chave (3 a 5) seja preferencialmente o **inglês** (*Title*, *Abstract* e *Keywords*).
+
 O manuscrito deve conter: título no idioma original e em um segundo idioma; resumo (150 a 250 palavras) e de 3 a 5 palavras-chave em dois idiomas; introdução; desenvolvimento; considerações finais; e referências.
 
 ## Templates Oficiais
