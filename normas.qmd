@@ -4,7 +4,7 @@ title: "Normas para Autores"
 
 ## Idiomas Aceitos
 
-São aceitas submissões inéditas em **português** e **espanhol**.
+São aceitas submissões inéditas em **português**, **espanhol** e **inglês**. Para textos em português ou espanhol, recomenda-se fortemente o envio de *Title*, *Abstract* e *Keywords* em **inglês**; para textos em inglês, solicita-se título, resumo e palavras-chave também em **português** ou **espanhol**.
 
 ## Modalidades e Extensão
 
