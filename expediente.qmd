@@ -28,6 +28,8 @@ title: "Expediente"
 
 ## Conselho Editorial
 
+O Conselho Editorial tem caráter consultivo e de respaldo científico; triagem, fluxo e diagramação ficam com a equipe executiva.
+
 * **Dr. Samuel Carvalheira de Maupeou** — Universidade Estadual do Ceará (PPGHCE-UECE), Fortaleza, CE, Brasil.  
   **ORCID:** [0000-0003-1434-2530](https://orcid.org/0000-0003-1434-2530) | **Currículo Lattes:** [http://lattes.cnpq.br/2022061979320243](http://lattes.cnpq.br/2022061979320243)
 
