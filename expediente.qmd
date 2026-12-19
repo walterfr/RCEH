@@ -7,7 +7,7 @@ title: "Expediente"
 | Campo | Informação Editorial |
 | :--- | :--- |
 | **Título do Periódico** | RCEH — Revista Cearense de Estudos Históricos |
-| **ISSN (Online)** | Em processo de solicitação ao [CBISSN/IBICT](https://cbissn.ibict.br/orientacoes/) |
+| **e-ISSN** | A solicitar ao [CBISSN/IBICT](https://cbissn.ibict.br/orientacoes/) após a publicação dos primeiros textos do Volume 1. |
 | **Periodicidade** | Fluxo contínuo anual |
 | **Idiomas** | Português, Espanhol e Inglês |
 | **Licença de Acesso Aberto** | [Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.pt-br) |
