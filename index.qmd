@@ -42,7 +42,7 @@ Confira o padrão ABNT, a extensão por modalidade e as orientações para envio
 
 ::: {.rceh-card}
 ### Chamada de Pareceristas
-Pesquisadores graduados, especialistas, mestres e doutores podem se cadastrar como pareceristas *ad hoc*.
+Pesquisadores mestrandos, mestres, doutorandos e doutores podem se cadastrar como pareceristas *ad hoc*.
 
 [Cadastrar-se como avaliador →](submissoes.qmd)
 :::
