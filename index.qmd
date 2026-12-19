@@ -15,7 +15,7 @@ Publicação acadêmica dedicada à pesquisa histórica, abrangendo teoria, hist
 [Acesso Aberto Diamante]{.badge-rceh}
 [Revisão Duplo-Cega]{.badge-rceh}
 [Fluxo Contínuo Anual]{.badge-rceh}
-[Português & Espanhol]{.badge-rceh}
+[Português, Espanhol & Inglês]{.badge-rceh}
 [Licença CC BY 4.0]{.badge-rceh}
 :::
 

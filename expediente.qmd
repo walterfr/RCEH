@@ -9,7 +9,7 @@ title: "Expediente"
 | **Título do Periódico** | RCEH — Revista Cearense de Estudos Históricos |
 | **ISSN (Online)** | Em processo de solicitação ao [CBISSN/IBICT](https://cbissn.ibict.br/orientacoes/) |
 | **Periodicidade** | Fluxo contínuo anual |
-| **Idiomas** | Português e Espanhol |
+| **Idiomas** | Português, Espanhol e Inglês |
 | **Licença de Acesso Aberto** | [Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.pt-br) |
 | **E-mail Editorial** | [walterfr@gmail.com](mailto:walterfr@gmail.com) |
 | **Site Oficial** | <https://walterfr.com.br/RCEH/> |
