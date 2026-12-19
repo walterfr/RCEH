@@ -121,7 +121,7 @@ toc: false
       Normas para Autores e Templates (.docx)
     </a>
     <a class="rceh-bio-btn" href="https://walterfr.com.br/RCEH/edicoes/v1-2026/index.html" target="_blank" rel="noopener">
-      Volume 1 (2026) — Publicações
+      Volume 1 (2026–2027) — Publicações
     </a>
     <a class="rceh-bio-btn" href="https://www.instagram.com/revistaceh" target="_blank" rel="noopener">
       Instagram Oficial (@revistaceh)
