@@ -12,7 +12,7 @@ website:
   site-url: "https://walterfr.com.br/RCEH/"
   repo-url: "https://github.com/walterfr/RCEH"
   favicon: imagens/favicon.svg
-  image: imagens/compartilhamento-1200x630.png
+  image: imagens/rceh-previa-tracado-v2.png
   open-graph:
     locale: pt_BR
     site-name: "RCEH — Revista Cearense de Estudos Históricos"
@@ -43,7 +43,7 @@ website:
     left: "RCEH — Revista Cearense de Estudos Históricos | Fluxo contínuo anual"
     right: "Licença CC BY 4.0 | Acesso Aberto Diamante"
 
-image: imagens/compartilhamento-1200x630.png
+image: imagens/rceh-previa-tracado-v2.png
 
 format:
   html:
