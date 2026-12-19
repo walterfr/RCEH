@@ -46,6 +46,7 @@ A RCEH adota boas práticas éticas editoriais inspiradas nos princípios do *Co
 
 * **Originalidade e triagem de similaridade:** todos os manuscritos devem ser inéditos e não estar sob avaliação simultânea em outro periódico. Na triagem inicial (*desk review*), a equipe editorial realiza verificação de similaridade e checagem de referências; casos de plágio, autoplágio, fabricação de dados ou omissão de conflitos de interesse resultam em rejeição imediata.
 * **Deveres das partes:** autores(as) respondem integralmente pela autoria, veracidade das fontes e licenciamento de imagens; pareceristas *ad hoc* obrigam-se ao sigilo dos manuscritos inéditos e à imparcialidade; a equipe editorial garante decisão fundamentada exclusivamente no mérito científico, sem discriminação de qualquer natureza.
+* **Conflito de interesse na equipe editorial:** membros da equipe editorial só emitem parecer sobre manuscritos de cuja triagem e decisão editorial não participam.
 * **Correções e retratações:** erros factuais relevantes identificados após a publicação serão corrigidos por meio de **Errata** vinculada ao DOI original. Violações éticas graves comprovadas após a publicação resultarão em **Nota de Retratação** pública, mantendo o registro histórico acessível com indicação clara de retratação.
 
 ## Preservação Digital
