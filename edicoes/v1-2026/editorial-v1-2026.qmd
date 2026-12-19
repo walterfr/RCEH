@@ -5,7 +5,7 @@ author:
     orcid: "0000-0001-5420-7187"
     affiliation: "Universidade Estadual do Ceará (PPGHCE-UECE) / SEDUC-CE, Fortaleza, CE, Brasil"
 date: "2026-11-22"
-abstract: "Editorial de abertura do Volume 1 (Ano 2026) da RCEH — Revista Cearense de Estudos Históricos, apresentando a proposta de Acesso Aberto Diamante, fluxo contínuo anual e as seções dedicadas à pesquisa histórica, à iniciação científica na graduação e aos relatos de experiência da Educação Básica."
+abstract: "Editorial de abertura do Volume 1 (2026–2027) da RCEH — Revista Cearense de Estudos Históricos, apresentando a proposta de Acesso Aberto Diamante, fluxo contínuo anual e as seções dedicadas à pesquisa histórica, à iniciação científica na graduação e aos relatos de experiência da Educação Básica."
 keywords:
   - "Editorial"
   - "Historiografia"
