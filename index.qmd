@@ -1,10 +1,13 @@
 ---
 title: "RCEH — Revista Cearense de Estudos Históricos"
-title-block-style: none
 pagetitle: "RCEH — Revista Cearense de Estudos Históricos"
 page-layout: full
 toc: false
 ---
+
+```{=html}
+<style>#title-block-header { display: none; }</style>
+```
 
 ::: {.hero-rceh}
 ::: {.sigla}
