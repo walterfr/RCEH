@@ -1,13 +1,5 @@
 #!/usr/bin/env python3
-"""Gera automaticamente _includes/nuvem-tags.html para a RCEH na paleta Traçado.
-
-- Enquanto houver menos de MIN_ARTIGOS artigos com keywords/categories em edicoes/,
-  exibe as linhas temáticas provisórias do escopo (linkando para sobre.html).
-- Ao atingir MIN_ARTIGOS, troca automaticamente para as palavras-chave reais dos
-  artigos publicados, com peso visual proporcional à frequência.
-
-Sem dependências externas (apenas biblioteca padrão do Python 3).
-"""
+"""Gera automaticamente _includes/nuvem-tags.html (estilo discreto, paleta Traçado)."""
 
 from __future__ import annotations
 
@@ -22,17 +14,21 @@ SAIDA_HTML = RAIZ / "_includes" / "nuvem-tags.html"
 
 MIN_ARTIGOS = 3
 
-# Fallback provisório: 9 linhas temáticas oficiais da RCEH (sobre.qmd)
 TAGS_ESCOPO = [
-    ("História do Ceará e do Nordeste", 3),
-    ("História do Brasil e América", 2),
-    ("História Urbana e Espacialidades", 2),
-    ("Historiografia e Teoria da História", 3),
-    ("História Social, Cultural, Política e Econômica", 2),
-    ("História Oral, Memória e Patrimônio Cultural", 3),
-    ("Ensino de História e Humanidades Digitais", 2),
-    ("História do Tempo Presente", 1),
-    ("História Pública e Usos do Passado", 2),
+    ("História do Ceará", 3),
+    ("Nordeste", 2),
+    ("Brasil e América", 1),
+    ("História Urbana", 2),
+    ("Espacialidades", 2),
+    ("Historiografia", 3),
+    ("Teoria da História", 2),
+    ("História Oral", 2),
+    ("Memória", 3),
+    ("Patrimônio", 2),
+    ("Ensino de História", 2),
+    ("Humanidades Digitais", 1),
+    ("Tempo Presente", 1),
+    ("História Pública", 2),
 ]
 
 FRONTMATTER_RE = re.compile(r"^---\s*\n(.*?)\n---", re.S)
@@ -48,17 +44,11 @@ def eh_rascunho(fm: str) -> bool:
 
 
 def extrair_lista_yaml(fm: str, chave: str) -> list[str]:
-    # Formato inline: keywords: [a, b, "c"]
     m_inline = re.search(rf"(?m)^{chave}:\s*\[(.*?)\]\s*$", fm)
     if m_inline:
-        bruto = m_inline.group(1)
-        itens = [i.strip().strip("\"'") for i in bruto.split(",")]
+        itens = [i.strip().strip("\"'") for i in m_inline.group(1).split(",")]
         return [i for i in itens if i]
 
-    # Formato em bloco:
-    # keywords:
-    #   - a
-    #   - b
     m_bloco = re.search(rf"(?m)^{chave}:\s*\n((?:[ \t]+-[ \t]+.+\n?)+)", fm)
     if m_bloco:
         itens = []
@@ -92,17 +82,16 @@ def coletar_tags_reais() -> tuple[list[tuple[str, int]], int]:
             continue
 
         artigos_com_tags += 1
-        vistas_no_artigo: set[str] = set()
+        vistas: set[str] = set()
         for t in tags:
             chave = t.casefold().strip()
-            if not chave or chave in vistas_no_artigo:
+            if not chave or chave in vistas:
                 continue
-            vistas_no_artigo.add(chave)
+            vistas.add(chave)
             contagem[chave] += 1
             grafia.setdefault(chave, t.strip())
 
-    resultado = [(grafia[k], v) for k, v in contagem.most_common(30)]
-    return resultado, artigos_com_tags
+    return [(grafia[k], v) for k, v in contagem.most_common(30)], artigos_com_tags
 
 
 def classe_peso(freq: int, minimo: int, maximo: int) -> str:
@@ -119,12 +108,7 @@ def classe_peso(freq: int, minimo: int, maximo: int) -> str:
 def renderizar_html(tags: list[tuple[str, int]], modo_real: bool) -> str:
     freqs = [f for _, f in tags]
     min_f, max_f = min(freqs), max(freqs)
-    titulo = "Palavras-chave" if modo_real else "Temas e Linhas do Escopo"
-    sub = (
-        ""
-        if modo_real
-        else '  <p class="rceh-tags-nota">Seleção provisória do escopo até a entrada dos primeiros artigos do Volume 1.</p>\n'
-    )
+    titulo = "Palavras-chave" if modo_real else "Temas"
 
     itens_html = []
     for termo, freq in tags:
@@ -146,30 +130,23 @@ def renderizar_html(tags: list[tuple[str, int]], modo_real: bool) -> str:
     corpo_tags = "\n".join(itens_html)
     return f"""<section class="rceh-tags-box" aria-label="{titulo}">
   <p class="rceh-tags-titulo">{titulo}</p>
-{sub}  <div class="rceh-tags-lista">
+  <div class="rceh-tags-lista">
 {corpo_tags}
   </div>
 </section>
 <style>
   .rceh-tags-box {{
-    margin-top: 28px;
-    padding: 18px 20px;
-    background: #FFFDF8;
-    border: 1px solid #E3DACB;
-    border-radius: 10px;
+    margin: 22px 0 18px 0;
+    padding: 14px 0 4px 0;
+    border-top: 1px solid #E3DACB;
     text-align: center;
   }}
   .rceh-tags-titulo {{
-    margin: 0 0 8px 0;
-    font-size: 0.85rem;
+    margin: 0 0 10px 0;
+    font-size: 0.72rem;
     font-weight: 600;
-    letter-spacing: 0.04em;
+    letter-spacing: 0.08em;
     text-transform: uppercase;
-    color: #6E6A60;
-  }}
-  .rceh-tags-nota {{
-    margin: 0 0 12px 0;
-    font-size: 0.82rem;
     color: #6E6A60;
   }}
   .rceh-tags-lista {{
@@ -177,46 +154,44 @@ def renderizar_html(tags: list[tuple[str, int]], modo_real: bool) -> str:
     flex-wrap: wrap;
     justify-content: center;
     align-items: center;
-    gap: 8px 10px;
+    gap: 5px 6px;
+    max-width: 760px;
+    margin: 0 auto;
   }}
   .rceh-tag {{
     display: inline-flex;
     align-items: center;
-    gap: 6px;
-    padding: 5px 12px;
+    gap: 4px;
+    padding: 2px 9px;
     border-radius: 999px;
     text-decoration: none;
-    line-height: 1.25;
+    line-height: 1.35;
     border: 1px solid #E3DACB;
+    background: transparent;
+    color: #6E6A60;
     transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
   }}
   .rceh-tag-sm {{
-    font-size: 0.84rem;
-    background: #F5F1E8;
-    color: #1E2421;
+    font-size: 0.76rem;
   }}
   .rceh-tag-md {{
-    font-size: 0.92rem;
-    font-weight: 500;
-    background: #F5F1E8;
+    font-size: 0.80rem;
     color: #1E2421;
-    border-color: #C9775A;
   }}
   .rceh-tag-lg {{
-    font-size: 1.0rem;
+    font-size: 0.84rem;
     font-weight: 600;
-    background: #9E3F24;
-    color: #FFFDF8;
-    border-color: #9E3F24;
+    color: #9E3F24;
+    border-color: #C9775A;
   }}
   .rceh-tag:hover, .rceh-tag:focus-visible {{
-    background: #1E2421;
-    color: #FFFDF8;
-    border-color: #1E2421;
+    background: #F5F1E8;
+    color: #1E2421;
+    border-color: #9E3F24;
   }}
   .rceh-tag-count {{
-    font-size: 0.74rem;
-    opacity: 0.8;
+    font-size: 0.68rem;
+    opacity: 0.7;
   }}
 </style>
 """
