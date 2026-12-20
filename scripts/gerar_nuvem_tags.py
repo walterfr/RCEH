@@ -70,7 +70,7 @@ def coletar_tags_reais() -> tuple[list[tuple[str, int]], int]:
         return [], 0
 
     for arq in sorted(DIR_EDICOES.rglob("*.qmd")):
-        if arq.name.lower() == "index.qmd":
+        if arq.name.lower() == "index.qmd" or arq.name.lower().startswith("editorial"):
             continue
         conteudo = arq.read_text(encoding="utf-8", errors="replace")
         fm = extrair_frontmatter(conteudo)
@@ -105,26 +105,33 @@ def classe_peso(freq: int, minimo: int, maximo: int) -> str:
     return "rceh-tag-sm"
 
 
+# Cores do kit Traçado com contraste AA sobre o papel (#F5F1E8):
+# barro 5,8:1, nanquim 14,0:1, pedra 4,8:1. Distribuídas em rodízio,
+# para que cada cor tenha a mesma quantidade de termos (diferença máxima de 1).
+CORES = ["rceh-cor-barro", "rceh-cor-nanquim", "rceh-cor-pedra"]
+
+
 def renderizar_html(tags: list[tuple[str, int]], modo_real: bool) -> str:
     freqs = [f for _, f in tags]
     min_f, max_f = min(freqs), max(freqs)
     titulo = "Palavras-chave" if modo_real else "Temas"
 
     itens_html = []
-    for termo, freq in tags:
+    for i, (termo, freq) in enumerate(tags):
         peso = classe_peso(freq, min_f, max_f)
+        cor = CORES[i % len(CORES)]
         termo_esc = html.escape(termo)
         if modo_real:
             sufixo = "artigo" if freq == 1 else "artigos"
             dica = f' title="{freq} {sufixo}"'
             contagem_span = f'<span class="rceh-tag-count">{freq}</span>'
-            href = "edicoes/"
+            href = "edicoes/v1-2026/"
         else:
             dica = ' title="Ver escopo da revista"'
             contagem_span = ""
             href = "sobre.html"
         itens_html.append(
-            f'    <a class="rceh-tag {peso}" href="{href}"{dica}>{termo_esc}{contagem_span}</a>'
+            f'    <a class="rceh-tag {peso} {cor}" href="{href}"{dica}>{termo_esc}{contagem_span}</a>'
         )
 
     corpo_tags = "\n".join(itens_html)
@@ -176,13 +183,22 @@ def renderizar_html(tags: list[tuple[str, int]], modo_real: bool) -> str:
   }}
   .rceh-tag-md {{
     font-size: 0.80rem;
-    color: #1E2421;
   }}
   .rceh-tag-lg {{
     font-size: 0.84rem;
     font-weight: 600;
+  }}
+  .rceh-cor-barro {{
     color: #9E3F24;
     border-color: #C9775A;
+  }}
+  .rceh-cor-nanquim {{
+    color: #1E2421;
+    border-color: #6E6A60;
+  }}
+  .rceh-cor-pedra {{
+    color: #6E6A60;
+    border-color: #E3DACB;
   }}
   .rceh-tag:hover, .rceh-tag:focus-visible {{
     background: #F5F1E8;

@@ -1,4 +1,6 @@
 ---
+title: "RCEH — Revista Cearense de Estudos Históricos"
+title-block-style: none
 pagetitle: "RCEH — Revista Cearense de Estudos Históricos"
 page-layout: full
 toc: false
