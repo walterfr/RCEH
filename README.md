@@ -1,6 +1,6 @@
 # RCEH — Revista Cearense de Estudos Históricos
 
-Projeto em Quarto para publicação do site oficial da **RCEH** no GitHub Pages (`https://walterfr.github.io/RCEH/`).
+Projeto em Quarto para publicação do site oficial da **RCEH** no GitHub Pages (`https://walterfr.com.br/RCEH/`).
 
 ## Como publicar no GitHub
 1. Extraia os arquivos deste pacote na raiz do repositório `https://github.com/walterfr/RCEH`.
