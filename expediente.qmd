@@ -20,7 +20,7 @@ title: "Expediente"
 ### Editor-Chefe e Responsável Técnico
 * **Walter Ferreira Rebouças** — Mestrando do Programa de Pós-Graduação em História, Culturas e Espacialidades (PPGHCE-UECE); Professor efetivo da Secretaria da Educação do Estado do Ceará (SEDUC-CE), Fortaleza, CE, Brasil.  
   **Contato:** [walterfr@gmail.com](mailto:walterfr@gmail.com) | **ORCID:** [0000-0001-5420-7187](https://orcid.org/0000-0001-5420-7187) | **Currículo Lattes:** [http://lattes.cnpq.br/0326539875036623](http://lattes.cnpq.br/0326539875036623)  
-  **Projeto correlato:** [DatasFatosCE](https://walterfr.github.io/DatasFatosCE/)
+  **Projeto correlato:** [DatasFatosCE](https://walterfr.com.br/DatasFatosCE/)
 
 ### Editor Adjunto
 * **Me. João Paulo Luz Lima** — Mestre em História pelo Programa de Pós-Graduação em História, Culturas e Espacialidades (PPGHCE-UECE), Fortaleza, CE, Brasil.  
