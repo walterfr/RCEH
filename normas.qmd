@@ -86,3 +86,31 @@ Para apoiar docentes da Educação Básica e estudantes de graduação na estrut
 4. **Discussão e resultados parciais:** análise preliminar fundamentada nas fontes trabalhadas.
 5. **Considerações finais:** síntese dos achados até o momento e encaminhamentos da investigação.
 6. **Referências** (padrão ABNT).
+
+## Propostas de Dossiê Temático (Fluxo Contínuo)
+
+A RCEH — Revista Cearense de Estudos Históricos recebe, em fluxo contínuo, propostas de Dossiê Temático organizadas por pesquisadoras e pesquisadores com titulação mínima de **Mestrado ou Doutorado** (recomendando-se que, havendo dois organizadores, sejam de **instituições diferentes** e ao menos um possua título de **Doutor(a)**).
+
+### Estrutura e composição
+
+- **Quantidade:** de **4 (quatro) a 6 (seis) artigos** inéditos diretamente articulados à temática proposta. Além dos artigos, o dossiê poderá incluir **1 resenha crítica** e/ou **1 entrevista** com especialista da área.
+- **Diversidade institucional:** recomenda-se participação de autores de diferentes regiões, respeitando o limite máximo de **2 (dois) textos vinculados à mesma instituição**.
+- **Participação dos organizadores:** cada organizador(a) poderá submeter **no máximo 1 (um) artigo** de autoria ou coautoria no dossiê, cuja triagem e avaliação serão conduzidas exclusivamente pelo Editor-Chefe, sem acesso do organizador aos pareceres.
+- **Titulação dos autores:** seguem-se as regras das modalidades da RCEH (Comunicações de Pesquisa acolhem graduandos; Artigos seguem a exigência de avaliação duplo-cega por pares com titulação igual ou superior).
+
+### Como submeter a proposta
+
+- Envie em arquivo `.docx` pelo e-mail editorial da revista contendo: **nome completo**, **e-mail**, **link do Lattes/CNPq**, **ORCID** e **vínculo institucional** de cada organizador(a); **título do dossiê**; **resumo com justificativa, problema historiográfico e objetivos** (até 2.000 caracteres com espaço); e **sugestão de cronograma** (janela sugerida de recebimento de 60 a 90 dias).
+
+### Avaliação, publicação e salvaguarda
+
+- As propostas são analisadas por ordem de chegada pela Editoria e pelo Conselho Editorial, considerando **originalidade**, **relevância historiográfica**, **viabilidade de pareceristas** e **aderência às normas da RCEH** (incluindo política de IA e vocabulário controlado para palavras-chave).
+- **Todos os artigos do dossiê** passam integralmente pela avaliação por pares em sistema duplo-cego da revista — a aprovação da proposta não garante aprovação automática dos textos.
+- No fluxo contínuo, cada artigo aprovado poderá ser publicado imediatamente (com DOI via Zenodo e licença CC BY 4.0), identificado como parte do dossiê em aberto. Ao encerramento do prazo, o(s) organizador(es) entrega(m) o **texto de apresentação do dossiê**.
+- Caso menos de **3 (três) artigos** sejam aprovados ao final da avaliação, os textos aprovados serão publicados normalmente como **artigos em fluxo contínuo**, sem prejuízo aos autores.
+
+### Responsabilidades dos organizadores
+
+- Apoiar a divulgação da chamada aberta e realizar a **conferência prévia de adequação temática** dos manuscritos submetidos (exceto o próprio texto, se houver).
+- Redigir o **texto de apresentação** do dossiê ao término das avaliações.
+- Como política de captação de pareceristas *ad hoc* para somar ao banco vigente da revista, **sugere-se indicar ao menos 1 (um) nome de parecerista externo por artigo previsto** (com nome, e-mail, link do Lattes/CNPq, ORCID e titulação compatível, sem vínculo institucional direto com os autores potenciais). Cabe exclusivamente à Editoria da RCEH validar as indicações, conduzir a avaliação duplo-cega em seus formulários oficiais e proferir a decisão final.
