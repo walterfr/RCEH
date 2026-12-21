@@ -36,7 +36,7 @@ São aceitas submissões inéditas em **português**, **espanhol** e **inglês**
 * **Repositório, DOI e Preservação Digital (OAI-PMH):** [Comunidade RCEH no Zenodo](https://zenodo.org/communities/rceh/records) (CERN / OpenAIRE / BASE).
 * **Indexação e Dados Abertos:** Google Acadêmico, OpenAlex (via DataCite/Zenodo) e [Wikidata (Q142642712)](https://www.wikidata.org/wiki/Q142642712).
 * **Adesões e Boas Práticas:** Signatária da [Declaração DORA](https://walterfr.com.br/RCEH/politica.html#dora) e alinhada às diretrizes de IA da ANPUH-Brasil, CNPq, CAPES e MEC/CNE.
-* **Registros e Diretórios em Tramitação (após conclusão dos primeiros textos do Volume 1):** e-ISSN (CBISSN/IBICT), ROAD, Miguilim/Diadorim, Latindex, LivRe!, Sumários.org, Scilit, DOAJ, MIAR, Dialnet e (após consolidação de 2 anos) ERIH PLUS.
+* **Registros e Diretórios a Solicitar (após a publicação dos primeiros textos do Volume 1):** e-ISSN (CBISSN/IBICT), ROAD, Miguilim/Diadorim, Latindex, LivRe!, Sumários.org, Scilit, DOAJ, MIAR, Dialnet e (após consolidação de 2 anos) ERIH PLUS.
 
 ~~~{=html}
 <div class="rceh-indexadores-grid" style="margin-top:16px; padding:16px 20px; background:rgba(255,253,248,0.65); border:1px solid #d6cfc2; border-radius:10px; text-align:center;">
