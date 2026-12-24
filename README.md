@@ -14,7 +14,9 @@ A caixa com os formatos de citação e os arquivos RIS e BibTeX é gerada por `_
 
 - `author`, com `given` e `family` separados para cada pessoa;
 - `title` (e `subtitle`, se houver), `date` no formato AAAA-MM-DD, `keywords` e `abstract`;
-- em `citation`: `container-title`, `volume`, `doi`, `url` e, quando houver, `issue`, `page` (ex.: `10-28`) e `issn`.
+- em `citation`: `container-title`, `volume`, `doi`, `url` e, quando houver, `issue`, `page` (ex.: `10-28`), `issn` e `pdf-url`.
+
+O mesmo arquivo põe no cabeçalho da página as etiquetas `citation_*` que o Google Acadêmico lê. A do PDF só entra quando `pdf-url` aponta para um arquivo na mesma pasta da página, como o [Google exige](https://scholar.google.com/intl/en/scholar/inclusion.html).
 
 ## Apoie o projeto
 

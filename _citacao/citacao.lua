@@ -1,7 +1,8 @@
 -- RCEH · caixa "Como citar"
 -- Entra sozinha em toda página que tenha `citation` com `container-title` no
 -- cabeçalho YAML. Lê autoria, título, data, volume, páginas e DOI da própria
--- página; os formatos saem dos estilos CSL da pasta `estilos`.
+-- página; os formatos saem dos estilos CSL da pasta `estilos`. Põe também no
+-- cabeçalho as etiquetas que o Google Acadêmico lê.
 
 local ESTILOS = {
   { "abnt", "ABNT" }, { "acm", "ACM" }, { "acs", "ACS" }, { "ama", "AMA" },
@@ -103,6 +104,30 @@ local function gera_bib(d)
   return table.concat(l, "\n") .. "\n"
 end
 
+-- Etiquetas citation_* lidas pelo Google Acadêmico e pelo Zotero, nas regras de
+-- https://scholar.google.com/intl/en/scholar/inclusion.html
+local function etiquetas(d)
+  local l = {}
+  local function poe(nome, v)
+    if v and v ~= "" then
+      l[#l + 1] = '<meta name="citation_' .. nome .. '" content="' .. escapa_html(v) .. '">'
+    end
+  end
+  poe("title", d.titulo)
+  for _, a in ipairs(d.autores) do poe("author", a.family .. (a.given and (", " .. a.given) or "")) end
+  poe("publication_date", d.ano .. "/" .. d.mes .. "/" .. d.dia)
+  poe("journal_title", d.revista)
+  poe("volume", d.volume); poe("issue", d.numero)
+  poe("firstpage", d.pi); poe("lastpage", d.pf)
+  poe("issn", d.issn); poe("doi", d.doi); poe("language", d.lingua)
+  poe("keywords", table.concat(d.palavras, "; "))
+  poe("abstract_html_url", d.url); poe("fulltext_html_url", d.url)
+  -- O Google só aceita o PDF que está na mesma pasta da página; o do Zenodo fica de fora.
+  local dir = d.url and d.url:match("^(.*/)")
+  if d.pdf and dir and d.pdf:sub(1, #dir) == dir then poe("pdf_url", d.pdf) end
+  return table.concat(l, "\n")
+end
+
 local function referencia(d, estilo, lang)
   local ref = {
     id = "x", type = "article-journal", title = d.titulo_md, author = d.autores,
@@ -181,6 +206,7 @@ function Pandoc(doc)
     revista = texto(c["container-title"]), volume = s(c.volume), numero = s(c.issue),
     paginas = paginas, pi = pi, pf = pf, ano = ano, mes = mes, dia = dia,
     doi = s(c.doi), url = s(c.url), issn = s(c.issn),
+    pdf = s(c["pdf-url"]),
     lugar = s(c["publisher-place"]) or LOCAL_PADRAO, lingua = lingua,
     palavras = palavras, resumo = s(doc.meta.abstract),
   }
@@ -188,6 +214,8 @@ function Pandoc(doc)
   local base = pandoc.path.split_extension(pandoc.path.filename(quarto.doc.input_file))
   grava(base .. ".ris", gera_ris(d))
   grava(base .. ".bib", gera_bib(d))
+
+  quarto.doc.include_text("in-header", etiquetas(d))
 
   local modelos, botoes, abnt = {}, {}, nil
   for i, e in ipairs(ESTILOS) do
