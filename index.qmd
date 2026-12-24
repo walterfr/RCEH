@@ -71,7 +71,7 @@ Entre as abordagens e linhas temáticas privilegiadas estão **espacialidades**,
 ~~~
 
 ~~~{=html}
-<div class="rceh-home-selos" style="margin-top:32px; padding:16px 20px; background:#FFFDF8; border:1px solid #E3DACB; border-radius:10px; text-align:center;">
+<div class="rceh-home-selos" style="margin-top:32px; padding:16px 20px; background:#FFFDF8; border:1px solid #E3DACB; border-radius:2px; text-align:center;">
   <p style="margin:0 0 12px 0; font-size:0.85rem; font-weight:600; letter-spacing:0.04em; text-transform:uppercase; color:#6E6A60;">Infraestrutura, Dados Abertos e Adesões</p>
   <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:28px;">
     <a href="https://zenodo.org/communities/rceh/records" target="_blank" rel="noopener" title="Comunidade RCEH no Zenodo">

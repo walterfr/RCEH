@@ -39,8 +39,8 @@ São aceitas submissões inéditas em **português**, **espanhol** e **inglês**
 * **Registros e Diretórios a Solicitar (após a publicação dos primeiros textos do Volume 1):** e-ISSN (CBISSN/IBICT), ROAD, Miguilim/Diadorim, Latindex, LivRe!, Sumários.org, Scilit, DOAJ, MIAR, Dialnet e (após consolidação de 2 anos) ERIH PLUS.
 
 ~~~{=html}
-<div class="rceh-indexadores-grid" style="margin-top:16px; padding:16px 20px; background:rgba(255,253,248,0.65); border:1px solid #d6cfc2; border-radius:10px; text-align:center;">
-  <p style="margin:0 0 12px 0; font-size:0.85rem; font-weight:600; letter-spacing:0.04em; text-transform:uppercase; color:#4a4e4b;">Infraestrutura, Dados Abertos e Adesões</p>
+<div class="rceh-indexadores-grid" style="margin-top:16px; padding:16px 20px; background:#FFFDF8; border:1px solid #E3DACB; border-radius:2px; text-align:center;">
+  <p style="margin:0 0 12px 0; font-size:0.85rem; font-weight:600; letter-spacing:0.04em; text-transform:uppercase; color:#6E6A60;">Infraestrutura, Dados Abertos e Adesões</p>
   <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-around; gap:24px;">
     <a href="https://zenodo.org/communities/rceh/records" target="_blank" rel="noopener" title="Comunidade RCEH no Zenodo">
       <img src="zenodo-logo.svg" alt="Zenodo" style="height:44px; width:auto;">
