@@ -9,6 +9,13 @@ Projeto em Quarto para publicação do site oficial da **RCEH** no GitHub Pages 
 4. No GitHub, acesse **Settings > Pages**, selecione **Deploy from a branch** e escolha a branch `gh-pages` (pasta `/(root)`).
 5. A cada `git push` na branch `main`, o GitHub Actions renderiza e atualiza o site automaticamente.
 
+## Caixa "Como citar"
+A caixa com os formatos de citação e os arquivos RIS e BibTeX é gerada por `_citacao/citacao.lua` em toda página que tenha `citation` com `container-title` no cabeçalho. Não escreva a citação à mão. Use `edicoes/v1-2026/editorial-v1-2026.qmd` como modelo e preencha:
+
+- `author`, com `given` e `family` separados para cada pessoa;
+- `title` (e `subtitle`, se houver), `date` no formato AAAA-MM-DD, `keywords` e `abstract`;
+- em `citation`: `container-title`, `volume`, `doi`, `url` e, quando houver, `issue`, `page` (ex.: `10-28`) e `issn`.
+
 ## Apoie o projeto
 
 Se este projeto te ajudou, considere apoiar o desenvolvimento — qualquer contribuição ajuda a manter e melhorar o projeto:

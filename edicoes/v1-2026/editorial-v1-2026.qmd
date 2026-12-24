@@ -14,7 +14,6 @@ keywords:
   - "Acesso Aberto Diamante"
   - "Ensino de História"
 lang: pt
-appendix-cite-as: bibtex
 citation:
   type: article-journal
   container-title: "RCEH — Revista Cearense de Estudos Históricos"
@@ -45,7 +44,3 @@ Agradecemos a todas e todos os pesquisadores, docentes da Educação Básica, pa
 **Walter Ferreira Rebouças**  
 Editor-Chefe — RCEH (Revista Cearense de Estudos Históricos)  
 Fortaleza – CE, Brasil, 2026
-
-## Como citar este editorial (ABNT)
-
-REBOUÇAS, Walter Ferreira. Editorial de Lançamento: Ampliar o Acesso, Dialogar com a Sala de Aula e Formar Novos Pesquisadores. **RCEH — Revista Cearense de Estudos Históricos**, Fortaleza, v. 1, Ano 2026. DOI: [10.5281/zenodo.24450646](https://doi.org/10.5281/zenodo.24450646). Disponível em: &lt;<https://walterfr.com.br/RCEH/edicoes/v1-2026/editorial-v1-2026.html>&gt;.

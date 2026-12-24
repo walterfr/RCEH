@@ -46,6 +46,10 @@ website:
 
 image: imagens/rceh-previa-tracado-v2.png
 
+# Caixa "Como citar" nas páginas com `citation` (ver _citacao/citacao.lua)
+filters:
+  - _citacao/citacao.lua
+
 format:
   html:
     theme:
@@ -54,4 +58,5 @@ format:
     css: styles.css
     include-in-header: cabecalho.html
     toc: true
+    appendix-cite-as: false
     lang: pt

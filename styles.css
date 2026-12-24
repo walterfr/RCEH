@@ -355,3 +355,127 @@ li code:not(.sourceCode) {
   white-space: pre-wrap;
   overflow-wrap: anywhere;
 }
+
+/* Caixa "Como citar" com seletor de formatos */
+.rceh-citar {
+  background: var(--rceh-branco-papel);
+  border: 1px solid var(--rceh-areia);
+  border-top: 3px solid var(--rceh-nanquim);
+  border-radius: 2px;
+  padding: 1.2rem 1.3rem 1.3rem;
+  margin: 1.2rem 0 2rem;
+}
+
+.rceh-citar-nome,
+.rceh-citar-baixar {
+  font-family: var(--rceh-versalete);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--rceh-barro);
+  margin: 0 0 0.3rem;
+}
+
+.rceh-citar-texto {
+  margin: 0 0 1.1rem;
+  overflow-wrap: anywhere;
+}
+
+.rceh-citar .rceh-citar-formatos {
+  margin: 0;
+  border: 1px solid var(--rceh-nanquim);
+  border-radius: 2px;
+}
+
+.rceh-citar .rceh-citar-formatos summary {
+  color: var(--rceh-nanquim);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 44px;
+  padding: 0.5rem 1rem;
+  font-family: var(--rceh-sem-serifa);
+  font-weight: 700;
+  cursor: pointer;
+  list-style: none;
+}
+
+.rceh-citar-formatos summary::-webkit-details-marker {
+  display: none;
+}
+
+.rceh-citar-formatos summary::after {
+  content: "";
+  width: 0.55rem;
+  height: 0.55rem;
+  margin-right: 0.2rem;
+  border: solid var(--rceh-barro);
+  border-width: 0 2px 2px 0;
+  transform: translateY(-25%) rotate(45deg);
+}
+
+.rceh-citar-formatos[open] summary {
+  border-bottom: 1px solid var(--rceh-areia);
+}
+
+.rceh-citar-formatos[open] summary::after {
+  transform: translateY(25%) rotate(225deg);
+}
+
+.rceh-citar ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.rceh-citar-lista {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+}
+
+.rceh-citar li {
+  margin: 0;
+}
+
+.rceh-citar-lista button,
+.rceh-citar-arquivos a {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  min-height: 44px;
+  padding: 0.45rem 1rem;
+  font-family: var(--rceh-sem-serifa);
+  font-size: 1rem;
+  text-align: left;
+  color: var(--rceh-barro);
+  background: transparent;
+  border: 0;
+}
+
+.rceh-citar-lista button:hover,
+.rceh-citar-arquivos a:hover {
+  background: var(--rceh-areia);
+  color: var(--rceh-nanquim);
+}
+
+.rceh-citar-lista button[aria-pressed="true"] {
+  font-weight: 700;
+  color: var(--rceh-nanquim);
+  box-shadow: inset 3px 0 0 var(--rceh-barro);
+}
+
+.rceh-citar summary:focus-visible,
+.rceh-citar button:focus-visible,
+.rceh-citar a:focus-visible {
+  outline: 2px solid var(--rceh-barro);
+  outline-offset: 2px;
+}
+
+.rceh-citar-baixar {
+  border-top: 1px solid var(--rceh-areia);
+  margin: 0;
+  padding: 0.8rem 1rem 0.2rem;
+}
+
+.rceh-citar-arquivos {
+  padding-bottom: 0.4rem !important;
+}
